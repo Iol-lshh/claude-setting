@@ -1,14 +1,14 @@
 # Claude 설정
 
 - Claude Code 설정을 다른 환경에 그대로 가져다 쓰기 위한 디렉터리.
-- 설정 본체는 `local/`에 둠.
+- 프렉티스 설정은 `local/`에 두고, 쓸 만한 것만 `~/.claude/`로 복사해 실사용함.
 
 ## 구조
 
-| 경로 | 역할 |
-|---|---|
-| [`local/`](local/) | 현재 사용 중인 설정 본체 |
-| [`project/`](project/) | 프로젝트 전용 설정 자리. 현재 비어 있음 |
+| 경로 | 역할            |
+|---|---------------|
+| [`local/`](local/) | 전역 설정   |
+| [`project/`](project/) | 프로젝트 전용 설정 |
 
 ## local 구성
 
@@ -23,9 +23,12 @@
 | [`single-responsibility-principles.md`](local/.claude/principles/single-responsibility-principles.md) | 항상 |
 | [`intent-alignment-principles.md`](local/.claude/principles/intent-alignment-principles.md) | 항상 |
 | [`task-execution-principles.md`](local/.claude/principles/task-execution-principles.md) | 항상 |
+| [`language-principles.md`](local/.claude/principles/language-principles.md) | 항상 |
 | [`principle-writing-principles.md`](local/.claude/principles/principle-writing-principles.md) | 원칙 문서 작성·수정 |
 | [`feature-report-principles.md`](local/.claude/principles/feature-report-principles.md) | 피처 보고서 작성·수정 |
 | [`measurement-principles.md`](local/.claude/principles/measurement-principles.md) | 검증·평가·측정값 프롬프트 |
+| [`test-writing-principles.md`](local/.claude/principles/test-writing-principles.md) | 테스트 코드 작성·수정 |
+| [`test-environment-principles.md`](local/.claude/principles/test-environment-principles.md) | 테스트 코드 작성·수정 |
 
 ### 포맷
 
@@ -34,6 +37,24 @@
 | [`feature-report-format.md`](local/.claude/format/feature-report-format.md) | 피처 보고서 틀 |
 | [`usecase-format.md`](local/.claude/format/usecase-format.md) | 유스케이스 틀 |
 | [`intent-alignment-format.md`](local/.claude/format/intent-alignment-format.md) | 의도 정렬 보고 틀 |
+| [`pr-description-format.md`](local/.claude/format/pr-description-format.md) | PR 안내 틀 |
+| [`pr-review-format.md`](local/.claude/format/pr-review-format.md) | PR 리뷰 틀 |
+| [`feature-plan-format.md`](local/.claude/format/feature-plan-format.md) | 피처 계획 틀 |
+
+### 참조
+
+| 문서 | 용도 |
+|---|---|
+| [`document-output.md`](local/.claude/references/document-output.md) | 스킬 문서 산출물 저장 위치 |
+
+### 스킬
+
+| 스킬 | 용도 | 포맷 |
+|---|---|---|
+| [`pr-description`](local/.claude/skills/pr-description/SKILL.md) | PR 안내 작성 | `pr-description-format.md` |
+| [`pr-review`](local/.claude/skills/pr-review/SKILL.md) | PR 리뷰 작성 | `pr-review-format.md` |
+| [`feature-report`](local/.claude/skills/feature-report/SKILL.md) | 피처 보고서 작성 | `feature-report-format.md` |
+| [`feature-plan`](local/.claude/skills/feature-plan/SKILL.md) | 피처 계획 작성 | `feature-plan-format.md` |
 
 ## 가져다 쓰기
 
