@@ -24,6 +24,7 @@
 | [`intent-alignment-principles.md`](local/.claude/principles/intent-alignment-principles.md) | 항상 |
 | [`task-execution-principles.md`](local/.claude/principles/task-execution-principles.md) | 항상 |
 | [`language-principles.md`](local/.claude/principles/language-principles.md) | 항상 |
+| [`output-security-principles.md`](local/.claude/principles/output-security-principles.md) | 항상 |
 | [`principle-writing-principles.md`](local/.claude/principles/principle-writing-principles.md) | 원칙 문서 작성·수정 |
 | [`feature-report-principles.md`](local/.claude/principles/feature-report-principles.md) | 피처 보고서 작성·수정 |
 | [`measurement-principles.md`](local/.claude/principles/measurement-principles.md) | 검증·평가·측정값 프롬프트 |
@@ -36,6 +37,8 @@
 |---|---|
 | [`feature-report-format.md`](local/.claude/format/feature-report-format.md) | 피처 보고서 틀 |
 | [`usecase-format.md`](local/.claude/format/usecase-format.md) | 유스케이스 틀 |
+| [`issue-format.md`](local/.claude/format/issue-format.md) | 문제 항목 틀 |
+| [`code-reference-format.md`](local/.claude/format/code-reference-format.md) | 코드 참조 항목 틀 |
 | [`intent-alignment-format.md`](local/.claude/format/intent-alignment-format.md) | 의도 정렬 보고 틀 |
 | [`pr-description-format.md`](local/.claude/format/pr-description-format.md) | PR 안내 틀 |
 | [`pr-review-format.md`](local/.claude/format/pr-review-format.md) | PR 리뷰 틀 |
@@ -46,6 +49,7 @@
 | 문서 | 용도 |
 |---|---|
 | [`document-output.md`](local/.claude/references/document-output.md) | 스킬 문서 산출물 저장 위치 |
+| [`security/README.md`](local/.claude/references/security/README.md) | 보안 이슈 점검 기준 인덱스 |
 
 ### 스킬
 
