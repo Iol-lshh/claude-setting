@@ -19,6 +19,7 @@
 | 문서 | 적용 |
 |---|---|
 | [`writing-principles.md`](local/.claude/principles/writing-principles.md) | 항상 |
+| [`output-content-principles.md`](local/.claude/principles/output-content-principles.md) | 항상 |
 | [`single-source-principles.md`](local/.claude/principles/single-source-principles.md) | 항상 |
 | [`single-responsibility-principles.md`](local/.claude/principles/single-responsibility-principles.md) | 항상 |
 | [`intent-alignment-principles.md`](local/.claude/principles/intent-alignment-principles.md) | 항상 |

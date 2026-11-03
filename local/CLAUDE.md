@@ -7,11 +7,13 @@
 ## 항상 적용
 
 - @.claude/principles/writing-principles.md
+- @.claude/principles/output-content-principles.md
 - @.claude/principles/single-source-principles.md
 - @.claude/principles/single-responsibility-principles.md
 - @.claude/principles/intent-alignment-principles.md
 - @.claude/principles/task-execution-principles.md
 - @.claude/principles/language-principles.md
+- @.claude/principles/output-security-principles.md
 
 ## 상황별 적용
 
