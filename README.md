@@ -44,6 +44,7 @@
 | [`pr-description-format.md`](local/.claude/format/pr-description-format.md) | PR 안내 틀 |
 | [`pr-review-format.md`](local/.claude/format/pr-review-format.md) | PR 리뷰 틀 |
 | [`feature-plan-format.md`](local/.claude/format/feature-plan-format.md) | 피처 계획 틀 |
+| [`principle-review-format.md`](local/.claude/format/principle-review-format.md) | 원칙 검토 틀 |
 
 ### 참조
 
@@ -60,6 +61,8 @@
 | [`pr-review`](local/.claude/skills/pr-review/SKILL.md) | PR 리뷰 작성 | `pr-review-format.md` |
 | [`feature-report`](local/.claude/skills/feature-report/SKILL.md) | 피처 보고서 작성 | `feature-report-format.md` |
 | [`feature-plan`](local/.claude/skills/feature-plan/SKILL.md) | 피처 계획 작성 | `feature-plan-format.md` |
+| [`tidy`](local/.claude/skills/tidy/SKILL.md) | 장황한 문서 정돈 | 대상 문서 종류의 포맷 |
+| [`principle-review`](local/.claude/skills/principle-review/SKILL.md) | 원칙 준수 검토 | `principle-review-format.md` |
 
 ## 가져다 쓰기
 
