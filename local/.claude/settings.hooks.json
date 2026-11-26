@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/inject-principles.sh",
+            "statusMessage": "항상 적용 원칙 주입 중..."
+          }
+        ]
+      }
+    ]
+  }
+}

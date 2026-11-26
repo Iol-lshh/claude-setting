@@ -6,14 +6,9 @@
 
 ## 항상 적용
 
-- @.claude/principles/writing-principles.md
-- @.claude/principles/output-content-principles.md
-- @.claude/principles/single-source-principles.md
-- @.claude/principles/single-responsibility-principles.md
-- @.claude/principles/intent-alignment-principles.md
-- @.claude/principles/task-execution-principles.md
-- @.claude/principles/language-principles.md
-- @.claude/principles/output-security-principles.md
+- 목록은 `.claude/principles/always-apply.txt`.
+- 세션 시작 훅이 목록의 문서 본문을 컨텍스트에 넣음.
+- 본문이 컨텍스트에 없으면 목록의 문서를 직접 읽을 것.
 
 ## 상황별 적용
 

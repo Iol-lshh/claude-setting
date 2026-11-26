@@ -32,6 +32,14 @@
 | [`test-writing-principles.md`](local/.claude/principles/test-writing-principles.md) | 테스트 코드 작성·수정 |
 | [`test-environment-principles.md`](local/.claude/principles/test-environment-principles.md) | 테스트 코드 작성·수정 |
 
+### 훅
+
+| 파일 | 용도 |
+|---|---|
+| [`always-apply.txt`](local/.claude/principles/always-apply.txt) | 항상 적용 원칙 목록 |
+| [`inject-principles.sh`](local/.claude/hooks/inject-principles.sh) | 목록의 원칙 본문을 세션 시작 시 컨텍스트에 주입 |
+| [`settings.hooks.json`](local/.claude/settings.hooks.json) | 훅 등록 조각 |
+
 ### 포맷
 
 | 문서 | 용도 |
@@ -66,6 +74,4 @@
 
 ## 가져다 쓰기
 
-- `local/CLAUDE.md`를 대상 환경의 `~/CLAUDE.md`로 복사함.
-- `local/.claude/`를 대상 환경의 `~/.claude/`로 복사함.
-- `CLAUDE.md`의 `@.claude/principles/...` 경로는 복사 위치 기준으로 해석됨.
+- 이 저장소에서 [`/apply-claude-local`](../.claude/skills/apply-claude-local/SKILL.md) 스킬을 실행함.
