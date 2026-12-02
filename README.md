@@ -71,6 +71,15 @@
 | [`feature-plan`](local/.claude/skills/feature-plan/SKILL.md) | 피처 계획 작성 | `feature-plan-format.md` |
 | [`tidy`](local/.claude/skills/tidy/SKILL.md) | 장황한 문서 정돈 | 대상 문서 종류의 포맷 |
 | [`principle-review`](local/.claude/skills/principle-review/SKILL.md) | 원칙 준수 검토 | `principle-review-format.md` |
+| [`lan-db`](local/.claude/skills/lan-db/SKILL.md) | LAN 서버 MySQL·OpenSearch 읽기 전용 조회 | — |
+
+### MCP
+
+| 문서 | 서버 | 용도 |
+|---|---|---|
+| [`lan-db.md`](local/mcp/lan-db.md) | `lan-mysql`, `lan-opensearch` | LAN 서버 DB 읽기 전용 조회. `lan-db` 스킬이 사용 |
+
+- MCP는 `~/.claude/` 로 복사하지 않고, 문서의 `claude mcp add` 명령으로 등록함.
 
 ## 가져다 쓰기
 
