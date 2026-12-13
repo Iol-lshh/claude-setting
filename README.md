@@ -71,7 +71,6 @@
 | [`feature-plan`](local/.claude/skills/feature-plan/SKILL.md) | 피처 계획 작성 | `feature-plan-format.md` |
 | [`tidy`](local/.claude/skills/tidy/SKILL.md) | 장황한 문서 정돈 | 대상 문서 종류의 포맷 |
 | [`principle-review`](local/.claude/skills/principle-review/SKILL.md) | 원칙 준수 검토 | `principle-review-format.md` |
-| [`lan-db`](local/.claude/skills/lan-db/SKILL.md) | LAN 서버 MySQL·OpenSearch 읽기 전용 조회 | — |
 
 ## 가져다 쓰기
 
