@@ -1,5 +1,5 @@
 #!/bin/sh
-# claude/local 설정을 ~/CLAUDE.md와 ~/.claude에 반영함.
+# local 설정을 ~/CLAUDE.md와 ~/.claude에 반영함.
 # 인자 없음: 미리보기. --apply: 반영.
 
 set -eu
@@ -11,7 +11,7 @@ case "${1:-}" in
 esac
 
 repo=$(cd "$(dirname "$0")/../../../.." && pwd)
-src="$repo/claude/local"
+src="$repo/local"
 dst="$HOME"
 fragment="$src/.claude/settings.hooks.json"
 settings="$dst/.claude/settings.json"
