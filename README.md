@@ -8,7 +8,7 @@
 | 경로 | 역할            |
 |---|---------------|
 | [`local/`](local/) | 전역 설정   |
-| [`project/`](project/) | 프로젝트 전용 설정 |
+| [`.claude/`](.claude/) | 이 저장소 전용 설정 |
 
 ## local 구성
 
@@ -83,4 +83,4 @@
 
 ## 가져다 쓰기
 
-- 이 저장소에서 [`/apply-claude-local`](../.claude/skills/apply-claude-local/SKILL.md) 스킬을 실행함.
+- 이 저장소에서 [`/apply-claude-local`](.claude/skills/apply-claude-local/SKILL.md) 스킬을 실행함.
